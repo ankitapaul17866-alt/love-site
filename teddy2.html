@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Teddy For You ❤️</title>
+
+<style>
+body {
+    background: #fff0f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Teddy container */
+.teddy {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    animation: dance 1s infinite alternate;
+}
+
+/* Head */
+.head {
+    width: 100px;
+    height: 100px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 25px;
+}
+
+/* Ears */
+.ear {
+    width: 40px;
+    height: 40px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.ear.left { top: -10px; left: 10px; }
+.ear.right { top: -10px; right: 10px; }
+
+/* Eyes */
+.eye {
+    width: 10px;
+    height: 10px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 40px;
+}
+
+.eye.left { left: 30px; }
+.eye.right { right: 30px; }
+
+/* Kiss (heart) */
+.kiss {
+    position: absolute;
+    top: 65px;
+    left: 45px;
+    font-size: 20px;
+    animation: kiss 1s infinite;
+}
+
+/* Dance animation */
+@keyframes dance {
+    from { transform: rotate(-10deg); }
+    to { transform: rotate(10deg); }
+}
+
+/* Kiss animation */
+@keyframes kiss {
+    0% { opacity: 0; transform: translateY(0); }
+    50% { opacity: 1; transform: translateY(-10px); }
+    100% { opacity: 0; transform: translateY(-20px); }
+}
+</style>
+</head>
+
+<body>
+<h1 font color:"#C00C12";text-align:"centre";>My KISS Attack for youuuuu-></h1>
+<p>
+<div class="tenor-gif-embed" data-postid="8390040012253133195" data-share-method="host" data-aspect-ratio="1.23267" data-width="45%">
+<a href="https://tenor.com/view/kiss-attack-love-gif-8390040012253133195">Kiss Attack GIF</a>from <a href="https://tenor.com/search/kiss-gifs">Kiss GIFs</a></div> 
+<script type="text/javascript" async src="https://tenor.com/embed.js"></script></p>
+</body>
+</html>
